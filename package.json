@@ -1,0 +1,14 @@
+{
+  "name": "smartlab",
+  "version": "1.1.0",
+  "description": "SmartLab - Sistem Manajemen Laboratorium Komputer (Node.js + MySQL)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --env-file-if-exists=.env test.js",
+    "schema": "node make-schema.js > schema.sql"
+  },
+  "engines": { "node": ">=22.9" },
+  "dependencies": { "mysql2": "^3.11.0" },
+  "license": "MIT"
+}

@@ -1,0 +1,14 @@
+# Opsional: MySQL siap pakai untuk pengembangan. Jalankan: docker compose up -d
+services:
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: smartlab
+      MYSQL_DATABASE: smartlab
+    ports:
+      - "3306:3306"
+    volumes:
+      - smartlab-data:/var/lib/mysql
+volumes:
+  smartlab-data:

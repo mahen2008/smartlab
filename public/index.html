@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SmartLab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="8" fill="#0b7a75"/><rect x="7" y="9" width="20" height="13" rx="2" fill="none" stroke="#fff" stroke-width="2"/><path d="M12 27h10M17 22v5" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path d="M12 15l3 3 6-6" stroke="#9ff0e8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><b>SmartLab</b><small>Manajemen Lab Komputer</small></div>
+    </div>
+    <nav id="nav" aria-label="Menu utama"></nav>
+    <div class="side-foot">
+      <span>Data tersimpan di database server.</span>
+      <button class="btn sm" data-act="reload" type="button">Muat ulang data</button>
+      <button class="btn sm" data-act="reset" type="button">Reset data contoh</button>
+    </div>
+  </aside>
+  <main class="main" id="main" tabindex="-1"></main>
+</div>
+<div id="modalRoot"></div>
+<div id="toastRoot" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
